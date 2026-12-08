@@ -1,0 +1,2 @@
+# Runtime uses Python 3 standard library only.
+# External system packages are installed by nexora.py --install.
